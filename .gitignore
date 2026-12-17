@@ -1,0 +1,10 @@
+# Keep environment-specific credentials and local storage private
+/config/database.php
+/config/app.php
+/.vscode/sftp.json
+/storage/*.jsonl
+/storage/*.log
+/storage/*.sqlite
+/storage/*.db
+.DS_Store
+Thumbs.db
